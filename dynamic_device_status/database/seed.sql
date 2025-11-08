@@ -1,0 +1,3 @@
+INSERT INTO companies (name) VALUES ('Alpha Corp'), ('Beta Ltd'), ('Gamma Inc');
+INSERT INTO devices (company_id, name) VALUES (1, 'Alpha-Device-1'), (1, 'Alpha-Device-2'), (2, 'Beta-Device-1'), (3, 'Gamma-Device-1');
+INSERT INTO device_readings (device_id, reading, created_at) VALUES (1, '{"temp":22}', NOW() - INTERVAL '30 seconds'), (2, '{"temp":20}', NOW() - INTERVAL '5 minutes'), (3, '{"temp":19}', NOW() - INTERVAL '1 minute'), (4, '{"temp":25}', NOW() - INTERVAL '2 minutes');
